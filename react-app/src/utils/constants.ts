@@ -185,6 +185,8 @@ const FULL_APP_PRE_RENDER_ID = "ts-full-app-pre-render";
 const LIVEBOARD_PRE_RENDER_ID = "ts-liveboard-pre-render";
 const FULL_APP_PRE_RENDER_CONTAINER_ID = "ts-fullapp-pre-render-root";
 const LIVEBOARD_PRE_RENDER_CONTAINER_ID = "ts-liveboard-pre-render-root";
+const SPOTTER_PRE_RENDER_ID = "ts-spotter-pre-render";
+const SPOTTER_PRE_RENDER_CONTAINER_ID = "ts-spotter-pre-render-root";
 
 const API = {
     TS_AUTH_PATH: "/api/rest/2.0/auth/token/full",
@@ -227,4 +229,6 @@ export {
     LIVEBOARD_PRE_RENDER_ID,
     FULL_APP_PRE_RENDER_CONTAINER_ID,
     LIVEBOARD_PRE_RENDER_CONTAINER_ID,
+    SPOTTER_PRE_RENDER_ID,
+    SPOTTER_PRE_RENDER_CONTAINER_ID,
 };
