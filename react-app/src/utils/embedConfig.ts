@@ -1,5 +1,13 @@
 import { getEmbedEnv } from "./embedEnv";
 import { HomePage, ListPage, Page, PrimaryNavbarVersion } from "@thoughtspot/visual-embed-sdk";
+import {
+    FULL_APP_PRE_RENDER_ID,
+    FULL_APP_PRE_RENDER_CONTAINER_ID,
+    LIVEBOARD_PRE_RENDER_ID,
+    LIVEBOARD_PRE_RENDER_CONTAINER_ID,
+    SPOTTER_PRE_RENDER_ID,
+    SPOTTER_PRE_RENDER_CONTAINER_ID,
+} from "./constants";
 
 const customCSSVariables = {
     variables: {
@@ -38,6 +46,10 @@ const embedConfig = {
     },
 
     liveboardConfig: {
+        preRenderConfig: {
+            id: LIVEBOARD_PRE_RENDER_ID,
+            containerSelector: `#${LIVEBOARD_PRE_RENDER_CONTAINER_ID}`,
+        },
         get liveboardId() { return getEmbedEnv().liveboardId; },
         isLiveboardCompactHeaderEnabled: true,
         isLiveboardMasterpiecesEnabled: true,
@@ -56,6 +68,10 @@ const embedConfig = {
     },
 
     spotterConfig: {
+        preRenderConfig: {
+            id: SPOTTER_PRE_RENDER_ID,
+            containerSelector: `#${SPOTTER_PRE_RENDER_CONTAINER_ID}`,
+        },
         get worksheetId() { return getEmbedEnv().worksheetId; },
         updatedSpotterChatPrompt: true,
         spotterSidebarConfig: {
@@ -64,6 +80,10 @@ const embedConfig = {
     },
 
     fullAppConfig: {
+        preRenderConfig: {
+            id: FULL_APP_PRE_RENDER_ID,
+            containerSelector: `#${FULL_APP_PRE_RENDER_CONTAINER_ID}`,
+        },
         showPrimaryNavbar: true,
         modularHomeExperience: true,
         discoveryExperience: {
